@@ -1,0 +1,50 @@
+{
+  "name": "consentbee-react-sdk",
+  "version": "0.1.0",
+  "description": "React / Next.js SDK for the Consent Manager consent banner (thin client over banner.js + public API).",
+  "type": "module",
+  "main": "./dist/core.js",
+  "module": "./dist/core.js",
+  "types": "./dist/core.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "tsx test/core.test.ts"
+  },
+  "keywords": [
+    "consent",
+    "gdpr",
+    "ccpa",
+    "cookie-banner",
+    "react",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "react": "^18.3.1",
+    "@types/react": "^18.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/donnaldik/consentbee-react-sdk"
+  },
+  "author": "Lukáš Davidovič (https://github.com/donnaldik)"
+}
